@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пагельс Виктория — графический и UX/UI дизайнер</title>
+    <meta name="description" content="Портфолио Пагельс Виктории Дмитриевны — графический дизайнер, UX/UI-дизайнер, преподаватель ХТУ.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="stars" id="stars-container" aria-hidden="true"></div>
+
+    <header class="hero">
+        <div class="hero-line"></div>
+        <div class="hero-accent"></div>
+        <div class="hero-inner">
+            <p class="hero-kicker">ПОРТФОЛИО · 2026</p>
+            <h1>ПАГЕЛЬС<br>ВИКТОРИЯ<br>ДМИТРИЕВНА</h1>
+            <p class="hero-role">Графический дизайнер · UX/UI-дизайнер · преподаватель</p>
+            <div class="hero-dots">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Основная навигация">
+        <a href="#about" class="nav-link active"><i class="fas fa-user"></i> О себе</a>
+        <a href="#skills" class="nav-link"><i class="fas fa-layer-group"></i> Навыки</a>
+        <a href="#cases" class="nav-link"><i class="fas fa-briefcase"></i> Кейсы</a>
+        <a href="#experience" class="nav-link"><i class="fas fa-briefcase"></i> Опыт</a>
+        <a href="#contacts" class="nav-link"><i class="fas fa-paper-plane"></i> Контакты</a>
+    </nav>
+
+    <main class="container">
+
+        <!-- О СЕБЕ -->
+        <section id="about" class="section">
+            <div class="section-head">
+                <span class="section-index">01</span>
+                <h2>О себе</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-photo">
+                    <div class="photo-frame">
+                        <img src="images/victoria-portrait.jpg" alt="Пагельс Виктория Дмитриевна" class="photo-img">
+                        <span class="photo-caption">Виктория Пагельс</span>
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <p class="lead">Графический дизайнер и UX/UI-дизайнер с 10-летним опытом. Работаю с фирменным стилем, полиграфией, дизайн-системами и интерфейсами — от брендинга до передачи макетов в вёрстку.</p>
+                    <p>Веду проекты в кросс-функциональных командах: дизайн, разработка, маркетинг. Преподаю дизайн в Херсонском техническом университете, совмещаю практику с научной работой.</p>
+                    <p>Помогаю развивать художественную культуру Херсонской области. Активно участвую в культурно-образовательных проектах.</p>
+
+                    <div class="about-facts">
+                        <div class="fact">
+                            <strong>10+</strong>
+                            <span>лет в дизайне</span>
+                        </div>
+                        <div class="fact">
+                            <strong>ХТУ</strong>
+                            <span>старший преподаватель</span>
+                        </div>
+                        <div class="fact">
+                            <strong>Ростов-на-Дону</strong>
+                            <span>открыта к удалёнке/гибриду</span>
+                        </div>
+                    </div>
+
+                    <div class="about-badges">
+                        <div class="badge">
+                            <i class="fas fa-certificate"></i>
+                            <span>Грамоты об участии в научной конференции</span>
+                        </div>
+                        <div class="badge">
+                            <i class="fas fa-award"></i>
+                            <span>Благодарственное письмо от министра культуры</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- НАВЫКИ -->
+        <section id="skills" class="section hidden">
+            <div class="section-head">
+                <span class="section-index">02</span>
+                <h2>Навыки</h2>
+            </div>
+
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <h3><i class="fas fa-pen-nib"></i> Графика</h3>
+                    <ul>
+                        <li>Брендинг, логотипы</li>
+                        <li>Полиграфия и допечатная подготовка</li>
+                        <li>Иллюстрация</li>
+                        <li>Типографика и вёрстка</li>
+                        <li>Сувенирная продукция</li>
+                    </ul>
+                </article>
+
+                <article class="skill-card">
+                    <h3><i class="fas fa-mobile-alt"></i> UI/UX</h3>
+                    <ul>
+                        <li>Дизайн-системы и UI-kit</li>
+                        <li>Адаптивный дизайн</li>
+                        <li>Прототипирование</li>
+                        <li>Десктопные и мобильные интерфейсы</li>
+                        <li>Подготовка макетов к вёрстке</li>
+                    </ul>
+                </article>
+
+                <article class="skill-card">
+                    <h3><i class="fas fa-code"></i> Веб</h3>
+                    <ul>
+                        <li>Лендинги</li>
+                        <li>Многостраничные сайты</li>
+                        <li>Структура и навигация</li>
+                        <li>Работа с разработчиками</li>
+                    </ul>
+                </article>
+
+                <article class="skill-card">
+                    <h3><i class="fas fa-tools"></i> Инструменты</h3>
+                    <div class="chips">
+                        <span>Figma</span>
+                        <span>Photoshop</span>
+                        <span>Illustrator</span>
+                        <span>InDesign</span>
+                        <span>Affinity</span>
+                        <span>CorelDRAW</span>
+                        <span>Krita</span>
+                        <span>Blender</span>
+                    </div>
+                </article>
+            </div>
+
+            <div class="skills-extra">
+                <div class="extra-block">
+                    <h4>Soft skills</h4>
+                    <p>Кросс-функциональная команда · проект от брифа до вёрстки · ТЗ и брифы · дедлайны · внимание к деталям · креативное мышление.</p>
+                </div>
+                <div class="extra-block">
+                    <h4>Художественная база</h4>
+                    <p>Композиция и цвет · живопись (масло, акварель, акрил) · графика · скульптура.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- КЕЙСЫ -->
+        <section id="cases" class="section hidden">
+            <div class="section-head">
+                <span class="section-index">03</span>
+                <h2>Кейсы</h2>
+            </div>
+
+            <!-- Главные кейсы -->
+            <div class="cases-grid">
+                <article class="case-card case-card--wide">
+                    <div class="case-image">
+                        <img src="images/case-htu-brand.jpg" alt="Визуальная система ХТУ" class="case-img">
+                    </div>
+                    <div class="case-content">
+                        <div class="case-meta">2023 · Брендинг</div>
+                        <h3>Визуальная система ХТУ</h3>
+                        <p><strong>Задача:</strong> логотип и фирменный стиль университета — минималистичный, адаптивный, в цветах, близких к российскому флагу.</p>
+                        <p><strong>Решение:</strong> в знаке зашифрованы «%» и две точки на одной прямой — метафора помощи студенту в выборе направления. Дополнительный слой — буквица «Херъ». Шрифт — Golos Text.</p>
+                        <p><strong>Результат:</strong> внедрённая адаптивная система: основная, упрощённая и вертикальная версии, охранное поле, инверсия. После введения единого стиля увеличилось количество абитуриентов.</p>
+                        <div class="case-tags">
+                            <span>Логотип</span><span>Айдентика</span><span>Носители</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="case-card">
+                    <div class="case-image">
+                        <img src="images/case-htu-site.jpg" alt="Сайт ХТУ" class="case-img">
+                    </div>
+                    <div class="case-content">
+                        <div class="case-meta">2023 · Веб-дизайн</div>
+                        <h3>Сайт ХТУ</h3>
+                        <p><strong>Задача:</strong> макет десктопа и мобильной версии; минимализм, адаптив, версия для слабовидящих, нормы для образовательных сайтов.</p>
+                        <p><strong>Роль:</strong> UX-структура, UI-макет, адаптив, подготовка к вёрстке.</p>
+                        <p><strong>Результат:</strong> сайт оптимизировал процесс поступления — география абитуриентов расширилась за пределы Херсонской области.</p>
+                    </div>
+                </article>
+
+                <article class="case-card">
+                    <div class="case-image">
+                        <img src="images/case-druk.jpg" alt="DRUK на RemaDays Warsaw" class="case-img">
+                    </div>
+                    <div class="case-content">
+                        <div class="case-meta">2023 · Графика, UI</div>
+                        <h3>DRUK на RemaDays Warsaw</h3>
+                        <p><strong>Клиент:</strong> Денис Бояркин, DRUK Engine — цифровой инструмент для автоматизации типографий.</p>
+                        <p><strong>Задача:</strong> визуальное сопровождение стенда на выставке RemaDays Warsaw в стиле DRUK с логотипом, стилем и маскотом.</p>
+                        <p><strong>Результат:</strong> комплект материалов для стенда: плакаты, листовка, раскадровка анимационного ролика, визуалы для соцсетей. Особое внимание привлёк дизайн буклета из-за нестандартной конструкции.</p>
+                    </div>
+                </article>
+
+                <article class="case-card">
+                    <div class="case-image">
+                        <img src="images/case-landing.jpg" alt="Лендинг «Копирайтер»" class="case-img">
+                    </div>
+                    <div class="case-content">
+                        <div class="case-meta">2023 · Веб, UI</div>
+                        <h3>Лендинг «Копирайтер»</h3>
+                        <p><strong>Клиент:</strong> АртМастерс «Развивайся в профессии».</p>
+                        <p><strong>Решение:</strong> образ копирайтера — через В. Маяковского; стилистика русского конструктивизма; заголовки — Rodchenko, текст — PT Root.</p>
+                        <p><strong>Итог:</strong> лендинг демонстрировался на торжественном концерте вместе с другими работами участников образовательного проекта.</p>
+                    </div>
+                </article>
+
+                <article class="case-card">
+                    <div class="case-image">
+                        <img src="images/case-souvenirs.jpg" alt="Сувенирная продукция «В гостях у Науки»" class="case-img">
+                    </div>
+                    <div class="case-content">
+                        <div class="case-meta">2026 · Иллюстрация, графика</div>
+                        <h3>Сувенирная продукция «В гостях у Науки»</h3>
+                        <p><strong>Клиент:</strong> ФГБОУ ВО «Херсонский технический университет».</p>
+                        <p><strong>Решение:</strong> иллюстрации сочетают космическую тематику и русские народные сказки. Рисунки выполнены в Krita на графическом планшете, стилизованы под графику советской научной фантастики: чёрно-белые с единственным ярким малиновым акцентом.</p>
+                        <p><strong>Итог:</strong> 12 макетов книжных закладок и кардхолдеры для мобильного телефона. Продукция распространялась среди абитуриентов.</p>
+                    </div>
+                </article>
+
+                <article class="case-card">
+                    <div class="case-image">
+                        <img src="images/case-modernism.jpg" alt="Мерч «Херсонский модернизм»" class="case-img">
+                    </div>
+                    <div class="case-content">
+                        <div class="case-meta">2019 · Коллажи, графика</div>
+                        <h3>Урбанистический мерч «Херсонский модернизм»</h3>
+                        <p><strong>Клиент:</strong> проект «Херсонский модернизм назад в будущее».</p>
+                        <p><strong>Роль:</strong> редактирование и ретушь фотографий, разработка коллажей, подготовка макетов для печати.</p>
+                        <p><strong>Итог:</strong> 7 коллажей с разными зданиями. На итоговой выставке представлен мерч с авторскими принтами: магниты, футболки, экосумки.</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Второй ряд -->
+            <div class="cases-mini">
+                <article class="mini-card">
+                    <div class="mini-image">
+                        <img src="images/case-mentality.jpg" alt="Kherson Mentality" class="mini-img">
+                    </div>
+                    <h4>Kherson Mentality · 2026</h4>
+                    <p>Логотип и форма киберспортивной команды ХТУ. В знаке — шестерня и глаз дракона: технический университет + Dota 2.</p>
+                </article>
+
+                <article class="mini-card">
+                    <div class="mini-image">
+                        <img src="images/case-women-union.jpg" alt="Логотип отделения Союза женщин России" class="mini-img">
+                    </div>
+                    <h4>Союз женщин России · 2024</h4>
+                    <p>Дополнительный логотип, стилистически подобный основному. Образ — полотно «У камина» И. Н. Крамского. Применяется на сайте регионального филиала, в соцсетях и полиграфии.</p>
+                </article>
+
+                <article class="mini-card">
+                    <div class="mini-image">
+                        <img src="images/case-mood.jpg" alt="Веб-сервис «Заказ настроения»" class="mini-img">
+                    </div>
+                    <h4>Веб-сервис «Заказ настроения» · 2023</h4>
+                    <p>Практическое задание квалификационного этапа ArtMasters (компетенция «веб-дизайнер»), срок — 5 дней. Каталог «пакетов настроения», ручная настройка, десктоп/мобайл, светлая и тёмная темы.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ОПЫТ -->
+        <section id="experience" class="section hidden">
+            <div class="section-head">
+                <span class="section-index">04</span>
+                <h2>Опыт и образование</h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">август 2022 — н. в.</div>
+                    <div class="timeline-body">
+                        <h3>ХТУ · старший преподаватель кафедры дизайна; веб-дизайнер, графический дизайнер</h3>
+                        <p>Визуальная система и сайт университета, сувенирная продукция, логотип киберспортивной команды; преподавание + научная работа.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">июнь 2020 — июль 2022</div>
+                    <div class="timeline-body">
+                        <h3>DRUK Engine · UX/UI-дизайнер</h3>
+                        <p>Интерфейсы сервиса автоматизации типографий; сопровождение стенда на RemaDays Warsaw.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">июнь 2020 — февраль 2022</div>
+                    <div class="timeline-body">
+                        <h3>Типография «Скоропринт» · графический дизайнер</h3>
+                        <p>Полиграфия полного цикла: макеты, допечатная подготовка, сопровождение печати.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="edu-grid">
+                <div class="edu-card">
+                    <h3><i class="fas fa-graduation-cap"></i> Образование</h3>
+                    <p>Магистратура, 2016–2021 · Херсонский национальный технический университет, кафедра дизайна. Диплом магистра с отличием М21 № 077204. Специальность — графический дизайнер.</p>
+                </div>
+
+                <div class="edu-card">
+                    <h3><i class="fas fa-certificate"></i> Курсы и повышение квалификации</h3>
+                    <ul>
+                        <li>«Развивайся в Профессии III» — графический/моушн-дизайнер, АртМастерс, 2026</li>
+                        <li>«Развивайся в Профессии II» — сценограф, 2024</li>
+                        <li>«Развивайся в Профессии» — веб-дизайнер, 2023</li>
+                        <li>«Искусство плаката», арт-кластер «Таврида», 2026</li>
+                        <li>«Наука как искусство», «Таврида», 2023</li>
+                        <li>Дизайн-практикум, Мастерская управления «Сенеж», 2025</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="personal-block">
+                <h3><i class="fas fa-palette"></i> Личные проекты и выставки</h3>
+                <div class="personal-grid">
+                    <div>
+                        <h4>Личное</h4>
+                        <p>Авторский комикс в формате зин-журнала (А6; космос, русские сказки, инженерный юмор; 3D-визуализация локации в Blender) · диджитал-рисунки, арт-марафон «Рисуем графику» · живопись и графика: «Бухта Чехова» (2024, акварель), «Квартирник» (2023, масло, холст 60×80).</p>
+                    </div>
+                    <div>
+                        <h4>Выставки и конкурсы</h4>
+                        <p>Всероссийская выставка-конкурс товарных знаков «Золотая Блоха», 2026 · арт-марафон «Рисуем графику», ХТУ, 2026 · конференция «Дизайн-выходные», Тула, 2026 · ArtMasters, квалификационный этап, веб-дизайнер, 2023.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- КОНТАКТЫ -->
+        <section id="contacts" class="section hidden">
+            <div class="section-head">
+                <span class="section-index">05</span>
+                <h2>Контакты</h2>
+            </div>
+
+            <div class="contacts-grid">
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <span>+7 989 540-65-38</span>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <span>v.pagels@yandex.ru</span>
+                </div>
+                <div class="contact-card">
+                    <i class="fab fa-telegram"></i>
+                    <span>@vvpagels</span>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Ростов-на-Дону · открыта к удалёнке/гибриду, проектной работе, переезду</span>
+                </div>
+            </div>
+
+            <div class="qr-block">
+                <div class="qr-placeholder">
+                    <i class="fas fa-qrcode"></i>
+                    <span>QR-код на Dprofile</span>
+                </div>
+                <p>Наведите камеру, чтобы открыть профиль на Dprofile.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-line"></div>
+        <p class="footer-name">ПАГЕЛЬС ВИКТОРИЯ ДМИТРИЕВНА</p>
+        <p>Графический дизайнер · UX/UI-дизайнер · преподаватель</p>
+        <p>© 2026</p>
+    </footer>
+
+    <button class="scroll-top" id="scrollTopBtn" aria-label="Наверх">
+        <i class="fas fa-rocket"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
